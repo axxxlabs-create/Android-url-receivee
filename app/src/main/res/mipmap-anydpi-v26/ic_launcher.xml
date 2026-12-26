@@ -1,6 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
     <background android:drawable="@color/ax_bg" />
-    <foreground android:drawable="@drawable/ax_brand_banner" />
-    <monochrome android:drawable="@drawable/ax_brand_banner" />
+    <foreground android:drawable="@drawable/ax_launcher_foreground" />
 </adaptive-icon>
