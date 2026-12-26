@@ -47,7 +47,7 @@ public class ShareActivity extends Activity {
     private void forwardUrls() {
         CharSequence shared = getIntent().getCharSequenceExtra(Intent.EXTRA_TEXT);
         if (shared == null) {
-            Toast.makeText(this, "Share a URL to this app", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Share a URL to Ax Link Receiver", Toast.LENGTH_SHORT).show();
             finish();
             return;
         }

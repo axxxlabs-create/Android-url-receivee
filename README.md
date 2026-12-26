@@ -1,11 +1,12 @@
-# Termux Share URL Receiver
+# Ax Link Receiver (Branded Termux Share Project)
 
-Upgraded Android `ShareActivity` project that extracts shared HTTP/HTTPS URLs from `Intent.EXTRA_TEXT` and POSTs them directly as JSON (`{"url":"..."}`) to `http://127.0.0.1:8000/api/url_receiver` (no `com.termux.RUN_COMMAND` permission required).
+Overlay this zip on top of `termux-share-main/` to apply the **Ax** brand banner/theme (`#0F1115`, `#181B22`, `#4F8CFF`, `#22C55E`) and direct URL receiver forwarding.
 
-## Files updated
-- `app/src/main/AndroidManifest.xml` — uses `INTERNET` + `usesCleartextTraffic="true"`.
-- `app/src/main/java/com/axxxlabs/linkreceiver/ShareActivity.java` — background `HttpURLConnection` JSON POST.
-- `install-termux.sh` — verifies `~/url_scraper/app.py` and `~/url_scraper/start.sh`.
-
-## Switching to HTTPS (Caddy on 8443)
-Update `RECEIVER_URL` in `ShareActivity.java` to `https://127.0.0.1:8443/api/url_receiver` once your local CA/certificate is trusted on Android.
+## Included files
+- `app/src/main/AndroidManifest.xml` — uses `Theme.AxLinkReceiver`, `Theme.AxLinkReceiver.Translucent`, `@string/app_name`, and adaptive launcher icons.
+- `app/src/main/res/values/colors.xml` — Ax palette tokens.
+- `app/src/main/res/values/strings.xml` — `Ax Link Receiver` label.
+- `app/src/main/res/values/themes.xml` — dark Material theme + translucent share activity theme.
+- `app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml` — adaptive icon definition.
+- `app/src/main/res/drawable/ax_brand_banner.png` — placeholder/banner slot (copy your exported banner image here as `ax_brand_banner.png` and generate `mipmap-*` PNGs if needed).
+- `app/src/main/java/com/axxxlabs/linkreceiver/ShareActivity.java` — direct JSON `POST` receiver client.
